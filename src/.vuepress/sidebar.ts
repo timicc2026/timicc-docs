@@ -122,6 +122,19 @@ export default sidebar({
             ],
         },
         {
+            text: "生图模型教程",
+            icon: "pepicons-pop:paint-pallet-circle",
+            prefix: "paint/",
+            collapsible: false,
+            children: [
+                {
+                    text: "GPT-Image",
+                    icon: "material-symbols:image-outline",
+                    link: "GPTImage.md",
+                },
+            ],
+        },
+        {
             text: "官方客户端",
             icon: "material-symbols:desktop-windows",
             collapsible: false,
